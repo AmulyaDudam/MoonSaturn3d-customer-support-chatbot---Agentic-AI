@@ -40,15 +40,7 @@ The AI Agent is connected to both the Google Gemini Chat Model and Simple Memory
 - Connects Simple Memory to support conversational context.
 - Sends generated text responses back through Telegram.
 
-## Workflow Screenshot
-
-![MoonSaturn3D customer support chatbot workflow](screenshots/telegram-customer-support-workflow.webp)
-
-The supplied screenshot shows a successful n8n execution.
-
 ## Setup and Configuration
-
-The current repository contains the workflow screenshot and documentation. An n8n workflow JSON export was not provided, so an importable workflow file is not included.
 
 To recreate the workflow in n8n:
 
@@ -60,8 +52,6 @@ To recreate the workflow in n8n:
 6. Add a Telegram **Send a text message** node and configure it to send the AI Agent's response to the relevant chat.
 7. Test the workflow with sample Telegram messages before publishing or activating it.
 
-Node parameters, prompt instructions, Gemini model version, memory settings, and Telegram message mappings are not visible in the screenshot and are therefore not specified here.
-
 ## Learning Outcomes
 
 - Building an AI Agent workflow in n8n.
@@ -70,7 +60,4 @@ Node parameters, prompt instructions, Gemini model version, memory settings, and
 - Connecting Simple Memory to an AI Agent.
 - Sending generated responses back through Telegram.
 
-## Security
-
-- Store Telegram bot tokens and Google Gemini credentials in n8n's credential manager.
-- Do not commit API keys, bot tokens, OAuth credentials, or private customer conversations to GitHub.
+Stay tune to Agentic Ai journey!!!
