@@ -24,11 +24,3 @@
 5. Add Simple Memory and connect it to the AI Agent's Memory input.
 6. Configure the Telegram Send a text message node to send the agent's response to the originating chat.
 7. Test incoming messages and generated replies.
-
-## Details not available from the screenshot
-
-The exact Gemini model/version, AI Agent prompt, Simple Memory parameters, Telegram field mappings, and JSON workflow export were not provided. Configure these based on your own n8n setup.
-
-## Security
-
-Keep Telegram bot tokens, Gemini API keys, OAuth tokens, and private customer data out of the public repository. Use n8n's credential manager.
