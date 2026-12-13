@@ -1,0 +1,10 @@
+.env
+*.env
+credentials.json
+token.json
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
